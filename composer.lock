@@ -1,0 +1,97 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "0c82d08a56b9613dcd0f25c1e08ce433",
+    "packages": [
+        {
+            "name": "mirzaev/baza",
+            "version": "3.4.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.svoboda.works/mirzaev/baza",
+                "reference": "ec2721dc7727ebcd43b780892f3df6831dfff06b"
+            },
+            "require": {
+                "php": "^8.4"
+            },
+            "type": "database",
+            "autoload": {
+                "psr-4": {
+                    "mirzaev\\baza\\": "mirzaev/baza/system/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "WTFPL"
+            ],
+            "authors": [
+                {
+                    "name": "Arsen Mirzaev Tatyano-Muradovich",
+                    "email": "arsen@mirzaev.sexy",
+                    "homepage": "https://mirzaev.sexy",
+                    "role": "Programmer"
+                }
+            ],
+            "description": "Lightweight binary database by pure PHP",
+            "homepage": "https://git.svoboda.works/mirzaev/baza",
+            "keywords": [
+                "Plain",
+                "binary",
+                "lightweight"
+            ],
+            "support": {
+                "email": "arsen@mirzaev.sexy",
+                "issues": "https://git.svoboda.works/mirzaev/baza/issues",
+                "wiki": "https://git.svoboda.works/mirzaev/baza/wiki"
+            },
+            "time": "2025-08-08T14:27:29+00:00"
+        },
+        {
+            "name": "svoboda/time",
+            "version": "1.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.svoboda.works/svoboda/time",
+                "reference": "0764960606d56a9f0865ebb07671d30a7d232b6a"
+            },
+            "require": {
+                "php": "^8.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "svoboda\\time\\": "svoboda/time/system"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "WTFPL"
+            ],
+            "authors": [
+                {
+                    "name": "Arsen Mirzaev Tatyano-Muradovich",
+                    "email": "arsen@mirzaev.sexy",
+                    "homepage": "https://mirzaev.sexy",
+                    "role": "Programmer"
+                }
+            ],
+            "description": "Time since Svoboda was created",
+            "homepage": "https://git.svoboda.works/svoboda/time",
+            "time": "2025-02-02T11:04:25+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {
+        "php": "^8.4"
+    },
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}
