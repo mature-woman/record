@@ -4,21 +4,8 @@ declare(strict_types=1);
 
 namespace mirzaev\record\interfaces;
 
-// Svoboda time
-use svoboda\time\statement as svoboda;
-
-// Baza database
-use mirzaev\baza\database,
-	mirzaev\baza\column,
-	mirzaev\baza\record,
-	mirzaev\baza\enumerations\encoding,
-	mirzaev\baza\enumerations\type;
-
 // Built-in libraries
-use Exception as exception,
-	RuntimeException as exception_runtime,
-	LogicException as exception_logic,
-	InvalidArgumentException as exception_invalid_argument;
+use InvalidArgumentException as exception_invalid_argument;
 
 /**
  * Active Record
@@ -35,7 +22,7 @@ use Exception as exception,
  * @license http://www.wtfpl.net/ Do What The Fuck You Want To Public License
  * @author Arsen Mirzaev Tatyano-Muradovich <arsen@mirzaev.sexy>
  */
-interface ar
+interface record
 {
 	/**
 	 * Constructor

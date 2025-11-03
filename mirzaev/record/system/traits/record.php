@@ -10,7 +10,7 @@ use svoboda\time\statement as svoboda;
 // Baza database
 use mirzaev\baza\database,
 	mirzaev\baza\column,
-	mirzaev\baza\record,
+	mirzaev\baza\record as baza,
 	mirzaev\baza\enumerations\encoding,
 	mirzaev\baza\enumerations\type;
 
@@ -42,6 +42,13 @@ use Exception as exception,
 trait record
 {
 	/**
+	 * Record
+	 *
+	 * @var baza $record The record instance
+	 */
+	protected baza $record;
+
+	/**
 	 * Read
 	 *
 	 * Search for the record in the database
@@ -57,7 +64,7 @@ trait record
 			offset: 0
 		)[0] ?? false;
 
-		if ($record instanceof record) {
+		if ($record instanceof baza) {
 			// Initialized the record
 
 			// Exit (success)
@@ -79,9 +86,9 @@ trait record
 	{
 		// Writing into the database
 		$record = $this->database->read(
-			filter: fn(record $record) => $record->identifier === $this->record->identifier,
-			update: function (record &$record) {
-				$this->record->updated = mirzaev::timestamp();
+			filter: fn(baza $record) => $record->identifier === $this->record->identifier,
+			update: function (baza &$record) {
+				$this->record->updated = svoboda::timestamp();
 				$record = $this->record;
 			},
 			amount: 1,
