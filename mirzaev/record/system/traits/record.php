@@ -11,7 +11,6 @@ use svoboda\time\statement as svoboda;
 use mirzaev\baza\database,
 	mirzaev\baza\column,
 	mirzaev\baza\record as baza,
-	mirzaev\baza\enumerations\encoding,
 	mirzaev\baza\enumerations\type;
 
 // Built-in libraries
@@ -47,6 +46,29 @@ trait record
 	 * @var baza $record The record instance
 	 */
 	protected baza $record;
+
+	/**
+	 * Constructor
+	 *
+	 * @method record|null $record The record
+	 *
+	 * @return void
+	 */
+	public function __construct(?record $record = null)
+	{
+		// Initializing the database
+		/* $this->database = new database()
+			->encoding(encoding::utf8)
+			->columns(
+				new column('identifier', type::long_long_unsigned),
+				new column('updated', type::integer_unsigned),
+				new column('created', type::integer_unsigned)
+			)
+			->connect($this->file); */
+
+		// Initializing the record
+		$record instanceof record and $this->record = $record;
+	}
 
 	/**
 	 * Read
