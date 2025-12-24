@@ -51,11 +51,11 @@ trait record
 	/**
 	 * Constructor
 	 *
-	 * @method record|null $record The record
+	 * @method baza_record|null $record The record
 	 *
 	 * @return void
 	 */
-	public function __construct(?record $record = null)
+	public function __construct(?baza_record $record = null)
 	{
 		// Initializing the database
 		/* $this->database = new database()
