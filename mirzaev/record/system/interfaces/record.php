@@ -20,7 +20,7 @@ use InvalidArgumentException as exception_invalid_argument;
  * @package mirzaev\record\interfaces
  *
  * @method void __construct(record|null $record) Constructor
- * @method static|false read(callable $filter) Read from the database
+ * @method static|null read(callable $filter) Read from the database
  * @method static|false update() Update the record in the database
  *
  * @license http://www.wtfpl.net/ Do What The Fuck You Want To Public License
@@ -44,9 +44,9 @@ interface record
 	 *
 	 * Search for the record in the database
 	 *
-	 * @return static|false The record impementator object, if found
+	 * @return static|null The record implementator object
 	 */
-	public function read(callable $filter): static|false;
+	public function read(callable $filter): ?static;
 
 	/**
 	 * Update

@@ -30,7 +30,7 @@ use Exception as exception,
  * @package mirzaev\record\traits
  *
  * @method self __construct(?record $record) Constructor
- * @method static|false read(callable $filter) Read from the database
+ * @method static|null read(callable $filter) Read from the database
  * @method static|false update() Update the record in the database
  * @method void __set(string $name, mixed $value = null) Write into the database record property
  * @method mixed __get(string $name) Read from the database record property
@@ -76,9 +76,9 @@ trait record
 	 *
 	 * Search for the record in the database
 	 *
-	 * @return static|false The record impementator object, if found
+	 * @return static|null The record implementator object
 	 */
-	public function read(callable $filter): static|false
+	public function read(callable $filter): ?static
 	{
 		// Reading from the database
 		$record = $this->database->read(
@@ -95,7 +95,7 @@ trait record
 		}
 
 		// Exit (fail)
-		return false;
+		return null;
 	}
 
 	/**
